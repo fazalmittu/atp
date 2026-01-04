@@ -1,0 +1,28 @@
+{
+  "name": "tool_02_pipeline",
+  "category": "tool",
+  "root_task": "Create a data processing pipeline using shell commands. Given the input log files, perform: 1) Combine all log files into one, 2) Filter for ERROR and WARNING lines only, 3) Sort by timestamp, 4) Count occurrences of each error type, 5) Generate a final report showing top 5 most common errors. Save intermediate and final outputs.",
+  "input_paths": ["logs/"],
+  "expected_outputs": ["combined.log", "filtered.log", "error_counts.txt", "report.txt"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "files_combined": 0.2,
+      "filtered_correctly": 0.25,
+      "counts_accurate": 0.25,
+      "report_complete": 0.3
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["cat", "grep", "sort", "uniq", "wc", "head", "tail", "awk", "sed", "python", "python3"],
+    "max_tool_calls": 25,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 180,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["tool", "shell", "pipeline", "logs"]
+}
+

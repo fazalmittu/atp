@@ -1,0 +1,28 @@
+{
+  "name": "data_03_anomaly",
+  "category": "data",
+  "root_task": "Analyze the provided sensor_readings.csv for anomalies. Use statistical methods (e.g., Z-score > 3, or IQR method) to detect outliers in the 'temperature' and 'pressure' columns. Flag readings that are anomalous and output: anomalies.csv with flagged rows, a summary of how many anomalies were found per sensor, and visualization data (stats per sensor that could be used for plotting).",
+  "input_paths": ["sensor_readings.csv"],
+  "expected_outputs": ["anomalies.csv", "anomaly_summary.json"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "anomalies_detected": 0.35,
+      "method_appropriate": 0.25,
+      "output_formatted": 0.2,
+      "summary_useful": 0.2
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3"],
+    "max_tool_calls": 25,
+    "timeout_per_call_s": 60
+  },
+  "time_budget_s": 240,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["data", "anomaly-detection", "statistics", "pandas"]
+}
+

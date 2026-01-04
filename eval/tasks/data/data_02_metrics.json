@@ -1,0 +1,28 @@
+{
+  "name": "data_02_metrics",
+  "category": "data",
+  "root_task": "Analyze the provided website_traffic.csv and compute the following metrics: total page views, unique visitors, average session duration, bounce rate, top 5 pages by views, traffic by day of week, and peak hours. Output a metrics_report.json with all computed values and a summary.txt with human-readable insights.",
+  "input_paths": ["website_traffic.csv"],
+  "expected_outputs": ["metrics_report.json", "summary.txt"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "json_output_valid": 0.25,
+      "metrics_computed": 0.35,
+      "summary_readable": 0.2,
+      "insights_useful": 0.2
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3"],
+    "max_tool_calls": 25,
+    "timeout_per_call_s": 60
+  },
+  "time_budget_s": 240,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["data", "analysis", "metrics", "pandas"]
+}
+

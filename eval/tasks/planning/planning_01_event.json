@@ -1,0 +1,29 @@
+{
+  "name": "planning_01_event",
+  "category": "planning",
+  "root_task": "Create a comprehensive plan for a company team-building event for 50 people with a budget of $5,000. The event should be one full day, include both indoor and outdoor activities, catering, and team competitions. The plan should include: venue options with pros/cons, detailed schedule, budget breakdown, equipment/materials needed, contingency plans for weather, and a checklist for the organizer.",
+  "input_paths": [],
+  "expected_outputs": ["event_plan.md"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "document_exists": 0.15,
+      "has_structure": 0.15,
+      "budget_breakdown": 0.2,
+      "schedule_detailed": 0.2,
+      "contingency_plans": 0.15,
+      "checklist_included": 0.15
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "max_tool_calls": 15,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 240,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["planning", "event", "budget", "schedule"]
+}
+

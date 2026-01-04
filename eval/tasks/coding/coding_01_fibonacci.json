@@ -1,0 +1,30 @@
+{
+  "name": "coding_01_fibonacci",
+  "category": "coding",
+  "root_task": "Implement a Python module with a fibonacci function that returns the nth fibonacci number. The function should handle edge cases (n=0, n=1, negative numbers). Include comprehensive unit tests using pytest. The implementation should be efficient for large n (use memoization or iterative approach).",
+  "input_paths": [],
+  "expected_outputs": ["fibonacci.py", "test_fibonacci.py"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "code_exists": 0.2,
+      "code_runs": 0.2,
+      "tests_exist": 0.2,
+      "tests_pass": 0.2,
+      "handles_edge_cases": 0.2
+    },
+    "required_outputs": ["fibonacci.py"]
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3", "pytest"],
+    "max_tool_calls": 20,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 180,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "easy",
+  "tags": ["code", "python", "algorithm", "testing"]
+}
+

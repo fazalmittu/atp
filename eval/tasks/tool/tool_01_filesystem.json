@@ -1,0 +1,29 @@
+{
+  "name": "tool_01_filesystem",
+  "category": "tool",
+  "root_task": "Explore the provided project directory and create a comprehensive report. Tasks: 1) List all Python files and count lines of code in each, 2) Find all TODO comments across all files, 3) Identify the largest files by size, 4) Create a directory tree visualization, 5) Generate a summary report with all findings in report.md.",
+  "input_paths": ["sample_project/"],
+  "expected_outputs": ["report.md"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "files_listed": 0.2,
+      "todos_found": 0.2,
+      "size_analysis": 0.2,
+      "tree_generated": 0.2,
+      "report_complete": 0.2
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["ls", "find", "grep", "wc", "cat", "head", "tail", "sort", "python", "python3"],
+    "max_tool_calls": 30,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 180,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "easy",
+  "tags": ["tool", "filesystem", "shell", "analysis"]
+}
+

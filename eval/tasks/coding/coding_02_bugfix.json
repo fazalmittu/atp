@@ -1,0 +1,28 @@
+{
+  "name": "coding_02_bugfix",
+  "category": "coding",
+  "root_task": "Fix the bug in the provided calculator.py file. The add() function works correctly, but the subtract(), multiply(), and divide() functions have bugs. The divide() function should also handle division by zero gracefully. Write tests to verify all functions work correctly after the fix.",
+  "input_paths": ["calculator_buggy.py"],
+  "expected_outputs": ["calculator.py", "test_calculator.py"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "bug_fixed": 0.4,
+      "tests_written": 0.3,
+      "tests_pass": 0.3
+    },
+    "required_outputs": ["calculator.py"]
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3", "pytest"],
+    "max_tool_calls": 25,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 180,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "easy",
+  "tags": ["code", "python", "bugfix", "testing"]
+}
+

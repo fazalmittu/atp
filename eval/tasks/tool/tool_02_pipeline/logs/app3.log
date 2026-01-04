@@ -1,0 +1,19 @@
+2024-01-15 09:00:00 INFO Worker process started
+2024-01-15 09:00:05 DEBUG Loading task queue
+2024-01-15 09:01:00 INFO Processing task: task_001
+2024-01-15 09:01:30 ERROR File not found: input.csv
+2024-01-15 09:01:31 WARNING Skipping task_001
+2024-01-15 09:02:00 INFO Processing task: task_002
+2024-01-15 09:02:45 ERROR Memory allocation failed
+2024-01-15 09:02:46 WARNING Reducing batch size
+2024-01-15 09:03:00 INFO Task_002 completed
+2024-01-15 09:05:00 ERROR Authentication failed: invalid token
+2024-01-15 09:05:01 WARNING Refreshing credentials
+2024-01-15 09:06:00 INFO Processing task: task_003
+2024-01-15 09:08:00 ERROR Database connection failed: timeout
+2024-01-15 09:08:05 WARNING Queuing for retry
+2024-01-15 09:10:00 INFO Worker process idle
+2024-01-15 09:15:00 ERROR Rate limit exceeded
+2024-01-15 09:15:01 WARNING Backing off for 60s
+2024-01-15 09:20:00 INFO Worker process terminated
+

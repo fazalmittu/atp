@@ -1,0 +1,29 @@
+{
+  "name": "planning_02_trip",
+  "category": "planning",
+  "root_task": "Plan a 5-day business trip to Tokyo for 3 executives. Requirements: flights from San Francisco, 4-star hotel in Shinjuku area, 2 client meetings (schedule TBD), cultural experience (one evening), business dinner options. Budget: $15,000 total. Deliverables: complete itinerary with times, accommodation recommendations, restaurant suggestions, transportation plan within Tokyo, cultural etiquette tips for business meetings, and emergency contact information format.",
+  "input_paths": [],
+  "expected_outputs": ["trip_itinerary.md"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "document_exists": 0.1,
+      "itinerary_complete": 0.25,
+      "accommodations": 0.15,
+      "logistics_detailed": 0.2,
+      "cultural_tips": 0.15,
+      "budget_considered": 0.15
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "max_tool_calls": 15,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 300,
+  "max_iterations": 60,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["planning", "travel", "business", "logistics"]
+}
+

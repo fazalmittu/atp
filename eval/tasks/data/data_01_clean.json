@@ -1,0 +1,29 @@
+{
+  "name": "data_01_clean",
+  "category": "data",
+  "root_task": "Clean the provided sales_data.csv file. Issues to fix: missing values in 'amount' column (replace with median), inconsistent date formats (standardize to YYYY-MM-DD), remove duplicate rows, fix typos in 'region' column (e.g., 'Noth' -> 'North', 'Sout' -> 'South'), and remove rows where amount is negative. Output a cleaned CSV file and a summary report showing what was cleaned.",
+  "input_paths": ["sales_data.csv"],
+  "expected_outputs": ["sales_data_cleaned.csv", "cleaning_report.txt"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "output_exists": 0.2,
+      "missing_values_handled": 0.2,
+      "dates_standardized": 0.2,
+      "duplicates_removed": 0.2,
+      "report_generated": 0.2
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3"],
+    "max_tool_calls": 20,
+    "timeout_per_call_s": 60
+  },
+  "time_budget_s": 240,
+  "max_iterations": 50,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["data", "cleaning", "csv", "pandas"]
+}
+

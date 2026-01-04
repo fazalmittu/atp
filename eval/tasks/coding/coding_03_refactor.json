@@ -1,0 +1,29 @@
+{
+  "name": "coding_03_refactor",
+  "category": "coding",
+  "root_task": "Refactor the provided user_manager.py to follow clean code principles. The current implementation has issues: functions are too long, there's code duplication, and error handling is inconsistent. Refactor to use proper separation of concerns, add type hints, improve error handling, and maintain the same public API. Write tests to ensure behavior is preserved.",
+  "input_paths": ["user_manager_messy.py"],
+  "expected_outputs": ["user_manager.py", "test_user_manager.py"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "code_cleaner": 0.3,
+      "api_preserved": 0.3,
+      "tests_pass": 0.2,
+      "type_hints_added": 0.2
+    },
+    "required_outputs": ["user_manager.py"]
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3", "pytest"],
+    "max_tool_calls": 30,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 300,
+  "max_iterations": 75,
+  "max_repairs": 4,
+  "difficulty": "medium",
+  "tags": ["code", "python", "refactoring", "clean-code"]
+}
+

@@ -1,0 +1,16 @@
+2024-01-15 09:00:01 INFO Application started
+2024-01-15 09:00:15 DEBUG Loading configuration
+2024-01-15 09:00:20 INFO Configuration loaded successfully
+2024-01-15 09:01:00 ERROR Database connection failed: timeout
+2024-01-15 09:01:05 WARNING Retrying database connection
+2024-01-15 09:01:10 INFO Database connected
+2024-01-15 09:05:00 ERROR File not found: config.yaml
+2024-01-15 09:05:01 WARNING Using default configuration
+2024-01-15 09:10:00 INFO Processing batch 1
+2024-01-15 09:10:30 ERROR Memory allocation failed
+2024-01-15 09:10:31 WARNING Triggering garbage collection
+2024-01-15 09:11:00 INFO Batch 1 completed
+2024-01-15 09:15:00 ERROR Database connection failed: timeout
+2024-01-15 09:15:05 WARNING Retrying database connection
+2024-01-15 09:20:00 INFO Shutdown initiated
+

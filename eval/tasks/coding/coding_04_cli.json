@@ -1,0 +1,29 @@
+{
+  "name": "coding_04_cli",
+  "category": "coding",
+  "root_task": "Create a command-line todo list application in Python using the click library. The CLI should support: 'add <task>' to add a task, 'list' to show all tasks, 'done <id>' to mark a task complete, 'remove <id>' to delete a task. Tasks should be stored in a JSON file. Include a --help option that explains usage. Write tests for the core functionality.",
+  "input_paths": [],
+  "expected_outputs": ["todo_cli.py", "test_todo_cli.py"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "cli_runs": 0.25,
+      "commands_work": 0.35,
+      "persistence": 0.2,
+      "tests_exist": 0.2
+    },
+    "required_outputs": ["todo_cli.py"]
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "allowed_commands": ["python", "python3", "pytest"],
+    "max_tool_calls": 35,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 300,
+  "max_iterations": 75,
+  "max_repairs": 4,
+  "difficulty": "medium",
+  "tags": ["code", "python", "cli", "testing"]
+}
+

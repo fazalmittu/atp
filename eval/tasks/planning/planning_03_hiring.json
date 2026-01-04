@@ -1,0 +1,29 @@
+{
+  "name": "planning_03_hiring",
+  "category": "planning",
+  "root_task": "Design a hiring pipeline for a senior software engineer position at a startup. Include: job description template, sourcing strategy, screening criteria, interview stages (technical and cultural), evaluation rubrics for each stage, timeline (aim for 3-4 weeks total process), and offer/negotiation guidelines. Also include red flags to watch for and questions to assess both technical skills and culture fit.",
+  "input_paths": [],
+  "expected_outputs": ["hiring_plan.md"],
+  "scoring": {
+    "type": "rubric",
+    "rubric": {
+      "document_exists": 0.1,
+      "job_description": 0.15,
+      "interview_stages": 0.2,
+      "evaluation_rubrics": 0.2,
+      "timeline_realistic": 0.15,
+      "comprehensive": 0.2
+    }
+  },
+  "tool_policy": {
+    "allow_shell": true,
+    "max_tool_calls": 15,
+    "timeout_per_call_s": 30
+  },
+  "time_budget_s": 300,
+  "max_iterations": 60,
+  "max_repairs": 3,
+  "difficulty": "medium",
+  "tags": ["planning", "hiring", "hr", "process"]
+}
+
